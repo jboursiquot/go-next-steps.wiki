@@ -15,7 +15,7 @@ This _should_ feel like a review of some basics. If you're struggling here, let 
 
 ### Exercise 1: Hello Gopher
 
-**Action Steps**
+#### Action Steps
 
 :one: In your terminal, create a new project folder where your Go code will live (e.g. `hellogopher`).
 
@@ -111,13 +111,13 @@ You will undoubtedly find yourself creating a lot of packages for use across pro
 
 In this exercise, we'll create a package that is meant to be used as a library rather than an executable.
 
-**Action Steps**
+#### Action Steps
 
 :one: Create a Go package named `stringutils` that exposes two behaviors: `Upper` and `Lower`. You may keep the package simple by leveraging an existing standard library package to do the heavy lifting.
 
 :two: Make use of your new package `stringutils` in the `hellogopher` program from Exercise 1.
 
-**Success Criteria**
+#### Success Criteria
 
 1. Successfully import your `stringutils` (e.g. `github.com/username/stringutils`) package into your `hellogopher` project.
 2. Successfully call on your package's behavior to perform an uppercase or lowercase of some string (e.g. `stringutils.Upper("some string")`).
@@ -163,13 +163,13 @@ Documentation is for users.
 Don't panic.
 ```
 
-> :exclamation: Treat the whole set of proverbs as a single newline-delimited raw string literal and store it in a constant before you start working with it. See [spec](https://golang.org/ref/spec#String_literals) for more on string literals in Go.
+> :bulb: Treat the whole set of proverbs as a single newline-delimited raw string literal and store it in a constant before you start working with it. See [spec](https://golang.org/ref/spec#String_literals) for more on string literals in Go.
 
 ### Exercise 3
 
 Given the newline-delimited proverbs string, count the number of words that appear on each line.
 
-**What you need to know**
+#### What you need to know
 
 - [Values](https://gobyexample.com/values)
 - [Variables](https://gobyexample.com/variables)
@@ -183,7 +183,7 @@ Given the newline-delimited proverbs string, count the number of words that appe
 
 > :bookmark: You will also find [Strings, bytes, and runes](https://blog.golang.org/strings) blog useful for understanding how Go treats strings.
 
-**Success Criteria**
+#### Success Criteria
 
 Your program output should look like the following:
 
@@ -215,13 +215,13 @@ Your program output should look like the following:
 
 In this exercise your task is to work with our original set of proverbs once more to count the occurrence of each character per line. You will need to make use of several of the concepts you've learned about so far, including variables, values, for and range, slices, and now maps and functions.
 
-**What you need to know**
+#### What you need to know
 
 - [Maps](https://gobyexample.com/maps)
 - [Functions](https://gobyexample.com/functions)
 - [Multiple Return Values](https://gobyexample.com/multiple-return-values)
 
-**Success Criteria**
+#### Success Criteria
 
 Your program's output should look _similar_ to the following:
 
@@ -292,7 +292,7 @@ Don't panic.
 
 In this exercise, you will build on what you've done in the previous exercise but this time, you will read your initial set of data (the proverbs) from a file.
 
-**What you need to know**
+#### What you need to know
 
 - [Errors](https://gobyexample.com/errors)
 - [Reading Files](https://gobyexample.com/reading-files)
@@ -305,14 +305,14 @@ In this exercise, you will build on what you've done in the previous exercise bu
 
 :two: Modify your program (or a copy of it) to read the initial string containing the proverbs from a file instead. 
 
-**Success Criteria**
+#### Success Criteria
 
 1. Your program should make use of a standard library package to read the file.
 2. Always handle your errors. If reading the file fails, you should stop execution of the program with an error message.
 3. Reading a file's content yields a slice of bytes ([]byte). If you're working with strings, you may need to make a type conversion.
 4. Your program's output should be the exact same as the previous exercise.
 
-> Hint: Most of your program will not change. Use the standard library to find the means of reading a file (in whole, to keep things simple for now), and using that content to do what you were doing before.
+> :bulb: Most of your program will not change. Use the standard library to find the means of reading a file (in whole, to keep things simple for now), and using that content to do what you were doing before.
 
 ## Summary
 
