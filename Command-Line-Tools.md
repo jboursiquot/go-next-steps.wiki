@@ -40,10 +40,10 @@ In this exercise, we'll make use of structs and methods on our structs to track 
 ### Objectives
 
 1. Create a `proverb` struct type that has a `line` attribute (of type string) and a `chars` attribute (of type `map[rune]int`).
-Define a method `countChars()` on your `proverb` type whose job is to perform the same character counting you were doing previously. Your method should not return a `map[rune]int` but instead mutate the `chars` map attached to the proverb.
-Define a (package-level) `newProverb(line string)` function (not a method on proverb) that takes in a proverb string and returns a pointer to a value of type proverb (i.e. `*proverb`). The returned proverb should be fully initialized with its characters already counted (hint: make use of the `countChars()` method when you initialize your proverb).
-Create a new function named `loadProverbs` that accepts a valid file path parameter, loads all of the proverbs from the file specified, and returns a slice of pointer to `proverb` and an `error` (recall multi-value returns).
-Change your program's output to iterate over each proverb in your list and output the character listing as we've done up to this point.
+2. Define a method `countChars()` on your `proverb` type whose job is to perform the same character counting you were doing previously. Your method should not return a `map[rune]int` but instead mutate the `chars` map attached to the proverb.
+3. Define a (package-level) `newProverb(line string)` function (not a method on proverb) that takes in a proverb string and returns a pointer to a value of type proverb (i.e. `*proverb`). The returned proverb should be fully initialized with its characters already counted (hint: make use of the `countChars()` method when you initialize your proverb).
+4. Create a new function named `loadProverbs` that accepts a valid file path parameter, loads all of the proverbs from the file specified, and returns a slice of pointer to `proverb` and an `error` (recall multi-value returns).
+5. Change your program's output to iterate over each proverb in your list and output the character listing as we've done up to this point.
 
 ## Summary
 
