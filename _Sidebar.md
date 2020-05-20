@@ -1,4 +1,5 @@
 * [Home][home]
+* [Basics][basics]
 
 [home]:https://github.com/jboursiquot/serverless-go-orchestration-on-aws-course/wiki
 
