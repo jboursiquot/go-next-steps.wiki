@@ -1,12 +1,17 @@
-# Basics
+Our journey begins with setting up a project that we can use to review some basics, including constants vs variables, executable entry point (i.e. func main()), declarations and assignments, scope, imports, packages (library vs executable), standard library vs external dependencies, and more.
 
-In this section, we'll review some basic and reinforce our understanding through some exercises.
+On this page:
+
+* [Getting Started](#getting-started)
+* [Looking Up Documentation](#looking-up-documentation)
+* [Libraries vs Executables](#libraries-vs-executables)
+* [Language Basics](#language-basics)
 
 ## Getting Started
 
-We'll use the following simply program as a warm-up and to ensure our local development environment is good to go.
+We'll use the following exercise as a warm-up and to ensure our local development environment is good to go.
 
-This should feel like a review of some basics. If you're struggling here, let the instructor know so that he can spend a little more time on topics that feel a little unclear to you.
+This _should_ feel like a review of some basics. If you're struggling here, let the instructor know so that he can spend a little more time on topics that feel a little unclear to you.
 
 ### Exercise 1: Hello Gopher
 
@@ -14,9 +19,11 @@ This should feel like a review of some basics. If you're struggling here, let th
 
 :one: In your terminal, create a new project folder where your Go code will live (e.g. `hellogopher`).
 
-> You will typically store your projects in a folder structure like so: $HOME/go/github.com/your-github-username/project.
+> We will typically store our projects in a folder structure like $HOME/go/github.com/username/project throughout this training.
 
 :two: Add a `main.go` file to your project and type the following code listing into it.
+
+> If you're still new to Go, resist the urge to copy-paste this code. It's best to type in the code to get used to writing Go code.
 
 ```go
 package main
@@ -83,9 +90,16 @@ $ go run main.go
 
 Looking up package documentation is something you'll be doing often. [pkg.go.dev](https://pkg.go.dev/) has become the official place to discover packages and their documentation. You'll find both standard library and community packages indexed.
 
+Other documentation sites you may come across:
+
+- [golang.org/doc](https://golang.org/doc/) (Good general starting point)
+- [golang.org/pkg](https://golang.org/pkg/) (Standard Library)
+- [godoc.org](https://godoc.org/) (Somewhat deprecated in favor of pkg.go.dev)
+
 > You may see the instructor pull up documentation using a tool called [Dash](https://kapeli.com/dash) and that's a handy way to have documentation at the ready.
 
 ## Libraries vs Executables
+
 There are two kinds of Go projects you create:
 
 1. those meant to be built and executed as we saw in the exercise above
@@ -99,14 +113,14 @@ In this exercise, we'll create a package that is meant to be used as a library r
 
 **Action Steps**
 
-:one: Create a Go package named `stringutils` that exposes two behaviors: `Upper` and `Lower`. You may keep the package simple by leveraging an existing standard library package to do the heavy lifting. 
+:one: Create a Go package named `stringutils` that exposes two behaviors: `Upper` and `Lower`. You may keep the package simple by leveraging an existing standard library package to do the heavy lifting.
 
-:two: Make use of your new package in the `hellogopher` program from Exercise 1.
+:two: Make use of your new package `stringutils` in the `hellogopher` program from Exercise 1.
 
 **Success Criteria**
 
-1. You have successfully import your `stringutils` (e.g. `github.com/username/stringutils`) package into your `hellogopher` project.
-2. You have successfully called on your package's behavior to perform an uppercase or lowercase of some string (e.g. `stringutils.Upper("some string")`).
+1. Successfully import your `stringutils` (e.g. `github.com/username/stringutils`) package into your `hellogopher` project.
+2. Successfully call on your package's behavior to perform an uppercase or lowercase of some string (e.g. `stringutils.Upper("some string")`).
 
 Example output:
 
@@ -149,7 +163,7 @@ Documentation is for users.
 Don't panic.
 ```
 
-:information_source: Treat the whole set of proverbs as a single newline-delimited raw string literal and store it in a constant before you start working with it. See [spec](https://golang.org/ref/spec#String_literals) for more on string literals in Go.
+> :exclamation: Treat the whole set of proverbs as a single newline-delimited raw string literal and store it in a constant before you start working with it. See [spec](https://golang.org/ref/spec#String_literals) for more on string literals in Go.
 
 ### Exercise 3
 
@@ -195,7 +209,11 @@ Your program output should look like the following:
 19. Don't panic. (WC: 2)
 ```
 
-> Hint: Use the `strings` package and find the appropriate function that helps you split your lines into words.
+> :bulb: Use the `strings` package and find the appropriate function that helps you split your lines into words.
+
+### Exercise 4
+
+In this exercise your task is to work with our original set of proverbs once more to count the occurrence of each character per line. You will need to make use of several of the concepts you've learned about so far, including variables, values, for and range, slices, and now maps and functions.
 
 **What you need to know**
 
@@ -203,13 +221,9 @@ Your program output should look like the following:
 - [Functions](https://gobyexample.com/functions)
 - [Multiple Return Values](https://gobyexample.com/multiple-return-values)
 
-### Exercise 4
-
-In this exercise your task is to work with our original set of proverbs once more to count the occurrence of each character per line. You will need to make use of several of the concepts you've learned about so far, including variables, values, for and range, slices, maps and functions.
-
 **Success Criteria**
 
-Your program's output should look like the following:
+Your program's output should look _similar_ to the following:
 
 ```
 Don't communicate by sharing memory, share memory by communicating.
@@ -270,6 +284,10 @@ Don't panic.
 'o'=1, 't'=1, 'i'=1, '.'=1, 'D'=1, '''=1, ' '=1, 'p'=1, 'a'=1, 'c'=1, 'n'=2,
 ```
 
+:thinking_face: If you used a map to help you solve this problem, can you think of why the order of the characters might differ each time you run the program? 
+
+> :bookmark: Check out [Go maps in action](https://blog.golang.org/maps).
+
 ### Exercise 5
 
 In this exercise, you will build on what you've done in the previous exercise but this time, you will read your initial set of data (the proverbs) from a file.
@@ -290,7 +308,7 @@ In this exercise, you will build on what you've done in the previous exercise bu
 **Success Criteria**
 
 1. Your program should make use of a standard library package to read the file.
-2. Always handle your errors. If reading the file fails, you should stop execution of the program with an error message (Hint: use panic).
+2. Always handle your errors. If reading the file fails, you should stop execution of the program with an error message.
 3. Reading a file's content yields a slice of bytes ([]byte). If you're working with strings, you may need to make a type conversion.
 4. Your program's output should be the exact same as the previous exercise.
 
@@ -300,9 +318,9 @@ In this exercise, you will build on what you've done in the previous exercise bu
 
 In this section, we covered the following:
 
-- Introduction to some of the building blocks of Go programming
 - The Go toolchain's run and build commands
 - How to look up Go package documentation
 - The difference between library code and executable code
+- Reviewed some of the building blocks of Go programming
 
-Now that we are a little more comfortable with some fundamentals, let's make use of this knowledge while building some command line tools in the next section.
+Now that we are a little more comfortable with some of the fundamentals, let's make use of this knowledge while building some command line tools in the next section.
