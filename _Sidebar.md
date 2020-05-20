@@ -4,6 +4,7 @@
 * [Command Line Tools][cli]
 * [Testing][testing]
 * [Interfaces][interfaces]
+* [HTTP Servers][http-servers]
 
 [home]:https://github.com/jboursiquot/serverless-go-orchestration-on-aws-course/wiki
 [getting-started]:https://github.com/jboursiquot/go-next-steps/wiki/Getting-Started
@@ -11,3 +12,4 @@
 [cli]:https://github.com/jboursiquot/go-next-steps/wiki/Command-Line-Tools
 [testing]:https://github.com/jboursiquot/go-next-steps/wiki/Testing
 [interfaces]:https://github.com/jboursiquot/go-next-steps/wiki/Interfaces
+[http-servers]:https://github.com/jboursiquot/go-next-steps/wiki/HTTP-Servers
