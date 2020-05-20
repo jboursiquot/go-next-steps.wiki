@@ -5,6 +5,7 @@
 * [Testing][testing]
 * [Interfaces][interfaces]
 * [HTTP Servers][http-servers]
+* [Dependencies][dependencies]
 
 [home]:https://github.com/jboursiquot/serverless-go-orchestration-on-aws-course/wiki
 [getting-started]:https://github.com/jboursiquot/go-next-steps/wiki/Getting-Started
@@ -13,3 +14,4 @@
 [testing]:https://github.com/jboursiquot/go-next-steps/wiki/Testing
 [interfaces]:https://github.com/jboursiquot/go-next-steps/wiki/Interfaces
 [http-servers]:https://github.com/jboursiquot/go-next-steps/wiki/HTTP-Servers
+[dependencies]:https://github.com/jboursiquot/go-next-steps/wiki/Dependencies
