@@ -6,7 +6,7 @@ Modify your program from Exercise 5 of the last section to take a file path as a
 
 ### Objectives
 
-1. Use an argument for the file to read (e.g. `-f some-file.txt`).
+1. Use an argument for the file to read (e.g. `go run main.go some-file.txt`).
 2. Make use of the `os` package to work with arguments.
 3. Exit the program with an error message if the file path provided is incorrect. Do not panic.
 4. Exit the program if no file path is provided. Do not panic.
