@@ -28,7 +28,7 @@ Don't panic.
 
 > :bulb: Treat the whole set of proverbs as a single newline-delimited raw string literal and store it in a constant before you start working with it. See [spec](https://golang.org/ref/spec#String_literals) for more on string literals in Go.
 
-### Exercise 3
+### Exercise 1
 
 Given the newline-delimited proverbs string, count the number of words that appear on each line.
 
@@ -74,7 +74,7 @@ Your program output should look like the following:
 
 > :bulb: Use the `strings` package and find the appropriate function that helps you split your lines into words.
 
-### Exercise 4
+### Exercise 2
 
 In this exercise your task is to work with our original set of proverbs once more to count the occurrence of each character per line. You will need to make use of several of the concepts you've learned about so far, including variables, values, for and range, slices, and now maps and functions.
 
@@ -151,7 +151,7 @@ Don't panic.
 
 > :bookmark: Check out [Go maps in action](https://blog.golang.org/maps).
 
-### Exercise 5
+### Exercise 3
 
 In this exercise, you will build on what you've done in the previous exercise but this time, you will read your initial set of data (the proverbs) from a file.
 

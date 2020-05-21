@@ -24,9 +24,13 @@ import github.com/gorilla/mux
 
 Navigate to your $HOME/go/src directory. What dependencies can you already see in there? Can you find out what kind of content pkg and bin directories hold?
 
+### What you need to know
+- [Using Go Modules](https://blog.golang.org/using-go-modules)
+- [justforfunc #42: Intro to Go Modules and SemVer](https://www.youtube.com/watch?v=aeF3l-zmPsY)
+
 ### Action Steps
 
-1. Next, create a new project or open up one of your existing exercises. We're going to make use of the `gorilla/mux` package.
+1. Next, create a new project and within it, issue the command `go mod init <module-name>` where `module-name` is the expected package path.
 2. Modify or refactor your program to make use of the `gorilla/mux` package as shown in the following listing.
 
 ```go
@@ -111,7 +115,7 @@ var errUnknownProverb = errors.New("Unknown Proverb")
 
 ### Action Steps (continued)
 
-1. In your terminal, navigate to your project and inside that folder, issue the following command: go mod tidy
+1. In your terminal, navigate to your project and inside that folder, issue the following command: `go mod tidy`
 2. This ensures that all your dependencies and their appropriate versions are all identified for your project.
 3. Show the contents of your go.mod file to see what released version was retrieved for your dependencies.
 

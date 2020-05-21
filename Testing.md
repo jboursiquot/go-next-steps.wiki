@@ -107,6 +107,54 @@ Modify your solution to Exercise 2 to add a TestMain function. In it, you can se
 
 - Read the following section of the documentation page on the testing package.
 
+## Benchmarks
+
+Go's `testing` package has built-in support for benchmarking the performance of Go code. In this section, we'll see how to write some simple benchmarks. That said, it's important to understand that performance tuning in Go (of which benchmarking plays a part) requires more coverage and time than we've dedicated to it here. See [Profileing Go Programs](https://github.com/golang/go/wiki/CommonMistakes) as a starting point. Now on to our benchmarks.
+
+Take the common recursive fibonacci implementation below:
+
+```go
+func fib(n int) int {
+	if n < 2 {
+		return n
+	}
+	return fib(n-1) + fib(n-2)
+}
+```
+
+To benchmark this function, our code, living in something like `fib_test.go`, will look something like so:
+
+```go
+func benchFib(i int, b *testing.B) {
+	for n := 0; n < b.N; n++ {
+		fib(i)
+	}
+}
+
+func BenchmarkFib1(b *testing.B) { benchFib(1, b)}
+func BenchmarkFib10(b *testing.B) { benchFib(10, b)}
+func BenchmarkFib20(b *testing.B) { benchFib(20, b)}
+```
+
+To run our benchmarks, we invoke `go test` with the `-bench` flag like so:
+
+```
+$ go test -bench=.   
+goos: darwin
+goarch: amd64
+pkg: github.com/jboursiquot/go-next-steps/testing/benchmarks
+BenchmarkFib1-12        742379979                1.62 ns/op
+BenchmarkFib10-12        3690924               299 ns/op
+BenchmarkFib20-12          30712             37152 ns/op
+PASS
+ok      github.com/jboursiquot/go-next-steps/testing/benchmarks 4.615sh
+```
+
+Some observations:
+
+1. Unlike regular tests that start with Test, benchmarks start with Benchmark.
+2. The benchmark functions run the target code b.N times during which b.N is adjusted until the benchmark function lasts long enough to be timed reliably.
+
 ## Summary
 
 In this section you learned how to use the testing package to test your Go code. You picked up some efficiency tricks with table-driven tests and learned how to do setup/teardown for each test.

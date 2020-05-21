@@ -1,5 +1,6 @@
-# Go Next Steps
-Writing effective and idiomatic production-grade Go.
+:information_source: **Go Next Steps: Writing effective and idiomatic production-grade Go.** is a [live online training](https://learning.oreilly.com/live-training/courses/go-next-steps/0636920386711/#schedule) offered through O'Reilly Learning.
+
+:exclamation: This training material was designed for a guided walkthough by the instructor and is best consumed along with the video recording of the training.
 
 ## About this training
 
@@ -44,7 +45,8 @@ And you’ll be able to:
 ## Recommended follow-up:
 
 - Read [Effective Go](https://golang.org/doc/effective_go.html) (article)
-- Explore [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments) (GitHub doc)
+- Read [Go Code Review Comments](https://github.com/golang/go/wiki/CodeReviewComments) (GitHub doc)
+- Read [Common Mistakes](https://github.com/golang/go/wiki/CommonMistakes) (GitHub doc)
 - Read [Package Testing](https://golang.org/pkg/testing/) (article)
 - Read [Table-Driven Tests](https://github.com/golang/go/wiki/TableDrivenTests) (article)
 - Read [Testable Examples in Go](https://blog.golang.org/examples) (article)

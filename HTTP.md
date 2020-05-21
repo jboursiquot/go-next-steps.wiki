@@ -1,4 +1,4 @@
-In this section, we learn the fundamentals of building HTTP servers in Go.
+In this section, we learn the fundamentals of building HTTP servers and clients in Go. Let's begin with servers.
 
 There are entire books written and videos produced about building web applications in Go. We'll focus on some fundamentals here so that you can further explore confidently on your own. Here's what we'll cover:
 
